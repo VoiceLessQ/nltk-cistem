@@ -9,6 +9,5 @@ readme = "README.md"
 keywords = ["nlp", "stemming", "german", "cistem", "nltk"]
 categories = ["text-processing", "internationalization"]
 exclude = ["/.github", "/difftest.py"]
-publish = false
 
 [dependencies]
