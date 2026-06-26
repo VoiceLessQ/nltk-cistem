@@ -1,0 +1,14 @@
+[package]
+name = "nltk-cistem"
+version = "0.1.0"
+edition = "2021"
+description = "NLTK's CISTEM stemmer for German ported to Rust (stem + segment, case-insensitive option)"
+license = "Apache-2.0"
+repository = "https://github.com/VoiceLessQ/nltk-cistem"
+readme = "README.md"
+keywords = ["nlp", "stemming", "german", "cistem", "nltk"]
+categories = ["text-processing", "internationalization"]
+exclude = ["/.github", "/difftest.py"]
+publish = false
+
+[dependencies]
